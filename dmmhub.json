@@ -1,0 +1,20 @@
+{
+  "schema_version": "1",
+  "name": "Lemon — Modules Dolibarr",
+  "description": "Modules Dolibarr gratuits et open-source publiés par Lemon (Clermont-Ferrand).",
+  "url": "https://hellolemon.fr",
+  "modules": [
+    {
+      "repo": "hello-lemon/module-dolibarr-lemonfacturx",
+      "public": true,
+      "name": "LemonFacturX",
+      "description": "Factur-X EN16931 dans les PDF factures clients."
+    },
+    {
+      "repo": "hello-lemon/module-dolibarr-lemonsuperpdp",
+      "public": true,
+      "name": "LemonSuperPDP",
+      "description": "Transport Factur-X via la Plateforme Agréée SUPER PDP."
+    }
+  ]
+}
