@@ -20,6 +20,7 @@ Tous les modules ci-dessous deviennent alors installables et maintenus à jour a
 |--------|-------------|
 | [LemonFacturX](https://github.com/hello-lemon/module-dolibarr-lemonfacturx) | Facturation électronique Factur-X EN16931 : injection du XML CrossIndustryInvoice dans les PDF factures clients. |
 | [LemonSuperPDP](https://github.com/hello-lemon/module-dolibarr-lemonsuperpdp) | Émission et réception des factures électroniques via la Plateforme Agréée SUPER PDP (complément transport de LemonFacturX). |
+| [LemonOups](https://github.com/hello-lemon/module-dolibarr-lemonoups) | Bouton « Émettre un avoir et solder » en un clic sur les factures client validées sans paiement. |
 
 ## Licence
 
