@@ -9,7 +9,7 @@ DMM permet d'installer et de mettre à jour des modules Dolibarr en un clic depu
 Dans Dolibarr → module **DoliModuleManager** → ajouter un hub, puis coller cette URL :
 
 ```
-https://raw.githubusercontent.com/hello-lemon/misc-catalogue-modules-dolibarr/main/dmmhub.json
+https://raw.githubusercontent.com/hello-lemon/modules-dolibarr-hub-dmm/main/dmmhub.json
 ```
 
 Tous les modules ci-dessous deviennent alors installables et maintenus à jour automatiquement.
